@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tabla Informativa - Inteligencia Artificial</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #FFD700, #1E90FF);
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.btn-principal {
+  padding: 0.6rem 1.2rem;
+  background-color: #FFD700;
+  color: #00008B;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+.btn-principal:hover { background-color: #FFA500; color:white; }
+
+header h1 {
+  flex-grow: 1;
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  margin: 0.5rem 0;
+  color: #00008B;
+}
+
+header p {
+  width: 100%;
+  text-align: center;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #00008B;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,139,0.3);
+  backdrop-filter: blur(5px);
+  min-width: 950px;
+}
+
+th, td {
+  padding: 1.2rem;
+  border-bottom: 1px solid rgba(0,0,139,0.2);
+  text-align: left;
+  word-wrap: break-word;
+}
+
+th {
+  background-color: rgba(255, 255, 0, 0.4);
+  font-size: 1.2rem;
+  color: #00008B;
+}
+
+td {
+  font-size: 1.05rem;
+  color: #000080;
+}
+
+tr:last-child td { border-bottom: none; }
+
+.navigation-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+}
+
+.navigation-buttons a {
+  text-decoration: none;
+  padding: 0.8rem 1.8rem;
+  background-color: #FFD700;
+  color: #00008B;
+  border-radius: 12px;
+  font-weight: bold;
+  border: 2px solid #00008B;
+  transition: all 0.3s ease;
+}
+
+.navigation-buttons a:hover {
+  background-color: #1E90FF;
+  color: white;
+  transform: scale(1.05);
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1.5rem 1rem 0.8rem;
+  font-size: 0.95rem;
+  color: #00008B;
+}
+
+@media (max-width: 1024px) {
+  table { min-width: 750px; }
+}
+
+@media (max-width: 768px) {
+  table { min-width: 600px; font-size: 0.95rem; }
+  th, td { padding: 1rem; }
+  .navigation-buttons { flex-direction: column; gap: 1rem; width: 100%; }
+  .navigation-buttons a { width: 100%; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  table { min-width: 100%; font-size: 0.9rem; }
+  header h1 { font-size: 1.6rem; }
+  header p { font-size: 0.9rem; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="btn-principal">Página Principal</a>
+  <h1>Tabla Informativa – Inteligencia Artificial</h1>
+  <p>Conceptos clave, definiciones y ejemplos sobre Inteligencia Artificial.</p>
+</header>
+
+<div class="table-wrapper">
+  <table>
+    <tr>
+      <th>Concepto</th>
+      <th>Definición</th>
+      <th>Ejemplo / Explicación</th>
+    </tr>
+    <tr>
+      <td>Información General</td>
+      <td>La IA permite automatizar tareas, analizar grandes datos y asistir en decisiones complejas.</td>
+      <td>Asistentes virtuales, reconocimiento de voz, sistemas de recomendación.</td>
+    </tr>
+    <tr>
+      <td>Aprendizaje Automático</td>
+      <td>Subcampo de la IA que permite a las máquinas aprender de datos sin ser programadas explícitamente.</td>
+      <td>Clasificación de imágenes, detección de fraudes, predicciones de ventas.</td>
+    </tr>
+    <tr>
+      <td>Redes Neuronales</td>
+      <td>Modelos inspirados en el cerebro humano que procesan información y reconocen patrones complejos.</td>
+      <td>Reconocimiento de voz, visión por computadora, generación de texto.</td>
+    </tr>
+    <tr>
+      <td>Procesamiento de Lenguaje Natural</td>
+      <td>Técnicas que permiten a las máquinas entender y generar lenguaje humano.</td>
+      <td>Chatbots, traducción automática, análisis de sentimientos.</td>
+    </tr>
+    <tr>
+      <td>Aplicaciones en Medicina</td>
+      <td>IA para diagnóstico, predicción y personalización de tratamientos médicos.</td>
+      <td>Detección temprana de enfermedades, análisis de imágenes médicas, medicina personalizada.</td>
+    </tr>
+    <tr>
+      <td>Aplicaciones en Educación</td>
+      <td>Sistemas inteligentes que adaptan contenidos y enseñanzas al estudiante.</td>
+      <td>Plataformas de aprendizaje adaptativo, tutores virtuales, análisis de desempeño.</td>
+    </tr>
+    <tr>
+      <td>Entretenimiento</td>
+      <td>Creación de contenidos personalizados y experiencias interactivas mediante IA.</td>
+      <td>Videojuegos con NPC inteligentes, recomendaciones de películas y música.</td>
+    </tr>
+    <tr>
+      <td>Desafíos</td>
+      <td>Privacidad, ética, sesgos en los algoritmos y accesibilidad de la tecnología.</td>
+      <td>Regulación de datos, auditorías de IA, inclusión digital.</td>
+    </tr>
+  </table>
+</div>
+
+<div class="navigation-buttons">
+  <a href="pagina2.html">Atrás</a>
+  <a href="formulario.html">Siguiente</a>
+</div>
+
+<footer>
+    <p>© 2025 | Diseñado por Marlene Elizabeth Ortiz</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulario - Inteligencia Artificial</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #FFD700, #1E90FF);
+      color: #000;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-principal {
+      padding: 0.6rem 1.2rem;
+      background-color: #FFD700;
+      color: #00008B;
+      border-radius: 6px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-right: 1rem;
+    }
+
+    .btn-principal:hover { background-color: #FFA500; color:white; }
+
+    header h1 {
+      flex-grow: 1;
+      text-align: center;
+      font-size: 2rem;
+      margin: 0.5rem 0;
+      color: #00008B;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00008B;
+    }
+
+    form {
+      background-color: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0,0,139,0.3);
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #FFD700;
+      color: #00008B;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #1E90FF;
+      color: white;
+    }
+
+    .navigation-buttons {
+      display:flex;
+      justify-content: space-between;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: #FFD700;
+      color: #00008B;
+      border-radius: 8px;
+      font-weight: bold;
+      width: 120px;
+      text-align: center;
+      border:2px solid #00008B;
+      transition: 0.3s;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: #1E90FF;
+      color: white;
+    }
+
+    footer {
+      margin-top:auto;
+      text-align:center;
+      padding:1rem;
+      font-size:0.9rem;
+      color:#00008B;
+    }
+
+    @media(max-width:600px){
+      header { flex-direction: column; align-items: center; }
+      .btn-principal { margin-bottom: 10px; }
+      .navigation-buttons { flex-direction: column; gap:1rem; align-items:center; }
+      .navigation-buttons a { width:100%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="btn-principal">Página Principal</a>
+  <h1>Formulario sobre Inteligencia Artificial</h1>
+</header>
+
+<p>Comparte tu perspectiva sobre cómo la IA puede transformar la educación, la industria y la vida cotidiana.</p>
+
+<form id="formulario">
+  <label for="nombre">Nombre completo:</label>
+  <input type="text" id="nombre" name="nombre" required />
+
+  <label for="correo">Correo electrónico:</label>
+  <input type="email" id="correo" name="correo" required />
+
+  <label for="opinion">¿Qué opinas sobre la Inteligencia Artificial?</label>
+  <textarea id="opinion" name="opinion" rows="4" required></textarea>
+
+  <button type="button" onclick="generarPDF()">Guardar en PDF</button>
+</form>
+
+<div class="navigation-buttons">
+  <a href="pagina3.html">Atrás</a>
+  <a href="pagina5.html">Siguiente</a>
+</div>
+
+<footer>
+  <p>© 2025 | Diseñado por Marlene Elizabeth Ortiz</p>
+</footer>
+
+<script>
+  const { jsPDF } = window.jspdf;
+
+  function generarPDF() {
+    const nombre = document.getElementById("nombre").value;
+    const correo = document.getElementById("correo").value;
+    const opinion = document.getElementById("opinion").value;
+
+    const doc = new jsPDF();
+    doc.setFontSize(14);
+    doc.text("Formulario: Inteligencia Artificial", 10, 10);
+    doc.text(`Nombre: ${nombre}`, 10, 20);
+    doc.text(`Correo: ${correo}`, 10, 30);
+    doc.text("Opinión:", 10, 40);
+    doc.text(opinion, 10, 50, { maxWidth: 180 });
+
+    doc.save("inteligencia_artificial_formulario.pdf");
+  }
+</script>
+
+</body>
+</html>

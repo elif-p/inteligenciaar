@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página Principal - Inteligencia Artificial</title>
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #FFD700, #1E90FF);
+  color: #00008B;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px #00008B88;
+}
+
+header p {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: #000080;
+  font-style: italic;
+}
+
+/* Contenedor de botones con grid */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(2, 120px);
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+/* Ajuste para los dos botones de la segunda fila centrados */
+.buttons-grid a:nth-child(4) {
+  grid-column: 2 / 3; /* Segunda columna */
+}
+.buttons-grid a:nth-child(5) {
+  grid-column: 3 / 4; /* Tercera columna */
+}
+
+/* Estilo de los botones */
+.buttons-grid a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #FFD700, #FFC300);
+  color: #00008B;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  text-align: center;
+  font-size: 1rem;
+}
+
+/* Hover: rebote y cambio de color */
+.buttons-grid a:hover {
+  transform: translateY(-10px) scale(1.1);
+  background: linear-gradient(145deg, #1E90FF, #00BFFF);
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* Presionar efecto */
+.buttons-grid a:active {
+  transform: translateY(2px) scale(0.95);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .buttons-grid {
+    grid-template-columns: repeat(2, 120px);
+    grid-template-rows: auto;
+  }
+  .buttons-grid a:nth-child(4),
+  .buttons-grid a:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttons-grid {
+    grid-template-columns: 120px;
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+}
+
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 1rem;
+  color: #00008B;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Inteligencia Artificial</h1>
+  <p>Bienvenido al mundo donde la tecnología aprende y evoluciona contigo</p>
+</header>
+
+<!-- Botones en grid -->
+<div class="buttons-grid">
+  <a href="pagina1.html">Información General</a>
+  <a href="pagina2.html">Video Informativo</a>
+  <a href="pagina3.html">Tabla Informativa</a>
+  <a href="formulario.html">Formulario</a>
+  <a href="pagina5.html">Información del Autor</a>
+</div>
+
+<footer>
+  <p>© 2025 | Diseñado por Marlene Elizabeth Ortiz</p>
+</footer>
+
+</body>
+</html>

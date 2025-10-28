@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Información General - Inteligencia Artificial</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, #003366, #87CEEB, #FFD700);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      position: relative;
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: rgba(0, 51, 102, 0.7);
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    }
+
+    header h1 {
+      color: #FFD700;
+      text-shadow: 0 0 10px #ffffff;
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+      color: #f0f0f0;
+    }
+
+    /* Botón Página Principal */
+    .btn-principal {
+      position: absolute;
+      left: 1rem;
+      top: 1.5rem;
+      background-color: #004aad;
+      color: white;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .btn-principal:hover {
+      background-color: #FFD700;
+      color: #003366;
+      box-shadow: 0 0 15px #FFD700;
+    }
+
+    .section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      gap: 2rem;
+    }
+
+    .section:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .text {
+      flex: 1 1 300px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+    }
+
+    .text strong {
+      color: #FFD700;
+    }
+
+    .imagen-parrafo {
+      flex: 1 1 300px;
+      max-width: 280px;
+      height: auto;
+      border: 2px solid #FFD700;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(255, 255, 0, 0.3);
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .navigation-buttons a {
+      text-decoration: none;
+      padding: 0.8rem 1.5rem;
+      background-color: #FFD700;
+      color: #003366;
+      border-radius: 8px;
+      font-weight: bold;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+      transition: all 0.3s ease;
+      margin: 0.5rem;
+    }
+
+    .navigation-buttons a:hover {
+      background-color: #004aad;
+      color: white;
+      box-shadow: 0 0 20px #004aad;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+        padding: 1.5rem;
+      }
+
+      .imagen-parrafo {
+        max-width: 100%;
+      }
+
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .btn-principal {
+        position: static;
+        display: inline-block;
+        margin-bottom: 1rem;
+      }
+
+      .navigation-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="btn-principal">Página Principal</a>
+    <h1>Inteligencia Artificial</h1>
+    <p>Información general, avances y futuro de la IA</p>
+  </header>
+
+  <!-- Información General -->
+  <div class="section">
+    <img src="imagenes/img9.jpg" alt="Inteligencia Artificial general" class="imagen-parrafo">
+    <div class="text">
+      <strong>INFORMACIÓN GENERAL</strong><br><br>
+      La <strong>Inteligencia Artificial (IA)</strong> es una rama de la informática que busca crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como el reconocimiento de voz, el aprendizaje, la resolución de problemas y la toma de decisiones.<br><br>
+      Actualmente, la IA se utiliza en casi todos los sectores: desde los asistentes virtuales como Siri o Alexa, hasta los algoritmos que recomiendan contenido en plataformas como YouTube o Netflix.<br><br>
+      Su desarrollo ha sido posible gracias al aprendizaje automático (<strong>machine learning</strong>) y las redes neuronales, que permiten a las máquinas aprender de la experiencia sin ser programadas explícitamente.<br><br>
+      📘 <strong>Aplicaciones comunes:</strong><br>
+      - Reconocimiento facial y de voz.<br>
+      - Traducción automática.<br>
+      - Diagnóstico médico asistido.<br>
+      - Vehículos autónomos.<br>
+      - Chatbots y asistentes virtuales.
+	  
+	  Existen diferentes tipos de inteligencia artificial:
+
+- IA débil o estrecha: diseñada para realizar tareas específicas, como asistentes virtuales o sistemas de recomendación.
+- IA general: aún en desarrollo, busca replicar la capacidad cognitiva humana en múltiples áreas.
+- IA superinteligente: una hipótesis futura en la que las máquinas superarían ampliamente la inteligencia humana.
+
+La historia de la IA comenzó en los años 50 con los primeros intentos de simular el pensamiento humano. Desde entonces, ha evolucionado gracias al aumento del poder computacional, la disponibilidad de grandes volúmenes de datos y avances en algoritmos de aprendizaje automático.
+
+Hoy en día, la IA se aplica en sectores como la medicina, la educación, la industria, el transporte y el entretenimiento. Aunque sus beneficios son numerosos, también plantea desafíos éticos como la privacidad, el sesgo algorítmico y el impacto en el empleo.
+
+Si deseas que este texto se adapte a un formato académico, institucional o visualmente validado, puedo ajustarlo según tus criterios.
+    </div>
+  </div>
+
+  <!-- Avances -->
+  <div class="section">
+    <img src="imagenes/img7.jpg" alt="Avances tecnológicos IA" class="imagen-parrafo">
+    <div class="text">
+      <strong>AVANCES RECIENTES EN INTELIGENCIA ARTIFICIAL</strong><br><br>
+      En los últimos años, la IA ha experimentado avances sorprendentes gracias a la combinación de grandes volúmenes de datos y potentes sistemas de procesamiento.<br><br>
+      Los modelos de lenguaje, como ChatGPT, pueden generar texto coherente, responder preguntas y mantener conversaciones naturales. En medicina, la IA detecta enfermedades con precisión superior a la humana.<br><br>
+      En el ámbito artístico, se crean imágenes, música y videos mediante IA generativa, transformando la creatividad digital.<br><br>
+      ⚙ <strong>Principales avances:</strong><br>
+      - IA generativa (creación de textos, imágenes y videos).<br>
+      - Robots autónomos con visión artificial.<br>
+      - Procesadores optimizados para redes neuronales.<br>
+      - IA aplicada a la educación personalizada.<br>
+      - Sistemas predictivos en economía y salud.
+	  
+	  Educación y medicina
+- Modelos de lenguaje en formación médica: La IA se está utilizando como herramienta docente en medicina, simulando razonamientos clínicos y mejorando la supervisión educativa. Sin embargo, también se advierte sobre la dependencia excesiva que puede afectar habilidades cognitivas humanas.
+
+👁 Diagnóstico a través de la retina
+- IA en oftalmología: Investigaciones recientes demuestran que un examen ocular asistido por IA puede detectar enfermedades como diabetes, hipertensión, Alzheimer y cáncer antes de que aparezcan síntomas perceptibles. La retina actúa como un espejo del estado general del cuerpo.
+
+🌎 Desarrollo regional
+- Colombia como líder en IA en América Latina: El país ha destacado por su inversión en talento digital, innovación tecnológica y regulación ética. Se están aplicando sistemas inteligentes en salud, educación y gestión pública.
+
+🔍 Tendencias globales
+- Modelos generativos y razonamiento avanzado: Se han perfeccionado algoritmos capaces de generar contenido complejo, razonar con mayor coherencia y adaptarse a contextos específicos. También se ha reducido el costo de inferencia, lo que permite una expansión más accesible de estas tecnologías.
+
+🚗 Robótica y transporte inteligente
+- Integración de IA en movilidad: Desde vehículos autónomos hasta sistemas de tráfico adaptativo, la IA está optimizando la eficiencia y seguridad en el transporte urbano.
+	  
+    </div>
+  </div>
+
+  <!-- Futuro -->
+  <div class="section">
+    <img src="imagenes/img4.jpg" alt="Futuro de la inteligencia artificial" class="imagen-parrafo">
+    <div class="text">
+      <strong>EL FUTURO DE LA INTELIGENCIA ARTIFICIAL</strong><br><br>
+      El futuro de la IA promete una transformación profunda en la forma en que vivimos, aprendemos y trabajamos.<br><br>
+      Se espera que la IA colabore estrechamente con los humanos, potenciando la creatividad y la productividad. La ética será un pilar fundamental, garantizando el uso responsable de estas tecnologías.<br><br>
+      🌍 <strong>Tendencias del futuro:</strong><br>
+      - Integración total en la educación y la medicina.<br>
+      - Robots domésticos inteligentes.<br>
+      - Asistentes personales hiperrealistas.<br>
+      - IA emocional que reconoce y responde a los sentimientos.<br>
+      - Políticas globales para regular su desarrollo.<br><br>
+      La Inteligencia Artificial no solo representa un avance tecnológico, sino una oportunidad para construir un futuro más eficiente, inclusivo y humano.
+	  Tendencias clave para los próximos años
+
+- Computación generativa en tiempo real: Empresas como NVIDIA están impulsando un modelo donde las máquinas no solo ejecutan tareas, sino que piensan y crean en tiempo real, emulando procesos cognitivos humanos.
+  
+- Educación personalizada por IA: Se espera que los sistemas educativos integren tutores inteligentes capaces de adaptarse al estilo de aprendizaje de cada estudiante, optimizando el rendimiento y reduciendo brechas.
+
+- Transformación empresarial: La IA dejará de ser una herramienta auxiliar para convertirse en el núcleo de la toma de decisiones, desde la gestión de datos hasta la creación de productos y servicios.
+
+- Banca emocional y predictiva: En el sector financiero, la IA está redefiniendo la relación con los usuarios, ofreciendo experiencias hiperpersonalizadas y anticipando necesidades antes de que se expresen.
+
+- Infraestructura digital autónoma: Se proyecta que las ciudades inteligentes funcionen con sistemas de IA que gestionen tráfico, energía, seguridad y servicios públicos sin intervención humana directa.
+
+---
+
+⚠ Desafíos y debates éticos
+
+- Sustitución laboral: Aunque se crearán nuevos roles, muchos empleos tradicionales podrían ser automatizados, lo que exige una reestructuración educativa y profesional urgente.
+
+- Gobernanza algorítmica: Se discute cómo regular el poder de decisión de las máquinas, especialmente en áreas sensibles como justicia, salud y política.
+
+- Propiedad intelectual y derechos de autor: Los modelos generativos plantean dilemas sobre la autoría de contenidos creados por IA.
+
+---
+    </div>
+  </div>
+
+  <!-- Navegación -->
+  <div class="navigation-buttons">
+    <a href="index.html">⬅ Atrás</a>
+    <a href="pagina2.html">Siguiente ➡</a>
+  </div>
+
+  <footer>
+    <p>© 2025 | Diseñado por Marlene Elizabeth Ortiz</p>
+  </footer>
+</body>
+</html>
